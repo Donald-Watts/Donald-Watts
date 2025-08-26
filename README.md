@@ -21,5 +21,5 @@ New Commons
 > "Build it to be bought, don't build it to last."
  
  
-### DM—if you live for fearless shipping and sharp, useful, disruptive builds.
+### Join Us: We ship fast, useful, and disruptive.
 
