@@ -1,7 +1,8 @@
 # Donald Watts  www.adlsconsulting.com
-**AI Workflow Architect  |  Symbolic Systems Engineer  |  Entropy-Reduction Specialist**
 
-I build frameworks that keep creative chaos from turning into tech debt.
+I'm building frameworks that keep creative chaos from turning into tech debt.
+
+**IMO** 
  
 Innovation
   ->
@@ -20,6 +21,4 @@ New Commons
 
 > "Build it to be bought, don't build it to last."
  
- 
-### Join Us: We ship fast, useful, and disruptive.
 
