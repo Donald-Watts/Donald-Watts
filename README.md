@@ -2,7 +2,7 @@
 
 I'm building frameworks that keep creative chaos from turning into tech debt.
 
-**IMO** 
+**In my observation this is a lasting trend** 
  
 Innovation
   ->
@@ -20,5 +20,7 @@ New Commons
   ↺ (repeat)
 
 > "Build it to be bought, don't build it to last."
+>
+> ** Save yourself time, specialize your data and build a system specific to your business needs.** 
  
 
