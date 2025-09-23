@@ -25,6 +25,6 @@ In this case I recommend:
 > 
 >  THE WAY TO GO:
 > 
->  Save yourself time, specialize your data and build a system specific to your business needs. 
+> **Save yourself time, specialize your data and build a system specific to your business needs.** 
  
 
