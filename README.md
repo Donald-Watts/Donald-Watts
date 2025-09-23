@@ -19,8 +19,12 @@ Backlash & Forks (community exits)
 New Commons
   ↺ (repeat)
 
+In this case I recommend: 
+
 > "Build it to be bought, don't build it to last."
->
-> ** Save yourself time, specialize your data and build a system specific to your business needs.** 
+> 
+>  THE WAY TO GO:
+> 
+>  Save yourself time, specialize your data and build a system specific to your business needs. 
  
 
